@@ -1,6 +1,6 @@
 # StickyChunk
 
-Welcome to the StickyChunk Wiki. Please use the following links below to learn more about the plugin.
+Welcome to the StickyChunk Wiki. Please use the following links below or the sidebar to learn more about the plugin.
 
 - **[Permissions]()** A comprehensive list of all the permission nodes available.
 - **[Commands]()** A detailed guide on each command for both player and server.
