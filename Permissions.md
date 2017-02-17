@@ -6,9 +6,9 @@
 | `stickychunk`<br />`sc` | Main command used to run other commands or display help. | `none` |
 | `sc help` | Displays info on command usage, if player has permission to use a command. | `stickychunk.command.help` |
 | `sc load [type]` | Used by a player to force load a chunk. | `stickychunk.command.create`<br />_*supports [argument perms](#command-arguments)_ |
-| `sc loadarea [type]` | Used by a player to force load a [region](). | `stickychunk.command.create`<br/>_*supports [argument perms](#command-arguments)_ |
-| `sc list` | Displays a list of the users forced [region]()s. | `stickychunk.command.list` |
-| `sc unload` | Used to unload the [region]() the user is stood in. | `stickychunk.command.delete`<br/>`stickychunk.command.delete.personal`<br/>`stickychunk.command.delete.world` |
+| `sc loadarea [type]` | Used by a player to force load a [region](https://github.com/DevOnTheRocks/StickyChunk/blob/master/src/main/java/rocks/devonthe/stickychunk/world/Region.java). | `stickychunk.command.create`<br/>_*supports [argument perms](#command-arguments)_ |
+| `sc list` | Displays a list of the users forced [region](https://github.com/DevOnTheRocks/StickyChunk/blob/master/src/main/java/rocks/devonthe/stickychunk/world/Region.java)s. | `stickychunk.command.list` |
+| `sc unload` | Used to unload the [region](https://github.com/DevOnTheRocks/StickyChunk/blob/master/src/main/java/rocks/devonthe/stickychunk/world/Region.java) the user is stood in. | `stickychunk.command.delete`<br/>`stickychunk.command.delete.personal`<br/>`stickychunk.command.delete.world` |
 
 ## Command Arguments
 
